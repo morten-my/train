@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videogalleri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Videogalleri</h1>
+    <p class="subtitle">Klik på et tag for at filtrere videoerne</p>
+  </header>
+
+  <nav id="filters" aria-label="Filtrér efter tag"></nav>
+
+  <main id="video-grid"></main>
+
+  <p id="empty-state" hidden>Ingen videoer matcher dette tag.</p>
+
+  <script src="videos-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
